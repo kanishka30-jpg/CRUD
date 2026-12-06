@@ -79,6 +79,11 @@ urlpatterns = [
 
 
 ## OUTPUT
+<img width="1025" height="387" alt="Screenshot 2026-12-06 123522" src="https://github.com/user-attachments/assets/a7200a7f-9eac-48b7-8600-f2dbe8a60eda" />
+<img width="572" height="385" alt="Screenshot 2026-12-06 123546" src="https://github.com/user-attachments/assets/dc7127a1-2664-4563-abb3-325550dd0ddb" />
+
+<img width="1171" height="822" alt="Screenshot 2026-12-06 123631" src="https://github.com/user-attachments/assets/e8043dc7-a332-4dd5-8280-6c84c30ad950" />
+<img width="1326" height="882" alt="Screenshot 2026-12-06 123712" src="https://github.com/user-attachments/assets/544f3f71-52ec-4bdc-a12c-34afaf2cfef6" />
 
 
 
