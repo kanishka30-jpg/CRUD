@@ -19,6 +19,65 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 ## PROGRAM
 
+math.html
+```
+html
+<html>
+<head>
+    <title>Churn Rate</title>
+</head>
+<body>
+    <h1>Churn Rate</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Customers Lost:</label>
+        <input type="number" name="lost" value="{{ lost }}"><br><br>
+
+        <label>Initial Customer:</label>
+        <input type="number" name="initial" value="{{ initial }}"><br><br>
+
+        <input type="submit" value="Calculate"><br><br>
+
+        <label>Churn Rate:</label>
+        <input type="number" value="{{ churnrate }}" readonly>
+    </form>
+</body>
+</html>
+```
+views.py
+```
+from django.shortcuts import render
+
+def churn_rate(request):
+    lost = float(request.POST.get('lost', 0) or 0)
+    initial = float(request.POST.get('initial', 0) or 0)
+
+    churnrate = 0
+    if request.method == 'POST' and initial != 0:
+        churnrate = (lost / initial) * 100
+
+    print("Customerslost =", lost)
+    print("InitialCustomers =", initial)
+    print("ChurnRate =", churnrate)
+
+    return render(request, 'myapp/math.html', {
+        'lost': lost,
+        'initial': initial,
+        'churnrate': churnrate,
+    })
+```
+urls.py
+```
+python
+from django.contrib import admin
+from django.urls import path
+from myapp import views
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', views.churn_rate, name='churn_rate'),
+]
+```
 
 
 ## OUTPUT
