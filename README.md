@@ -21,7 +21,6 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 math.html
 ```
-html
 <html>
 <head>
     <title>Churn Rate</title>
@@ -68,7 +67,6 @@ def churn_rate(request):
 ```
 urls.py
 ```
-python
 from django.contrib import admin
 from django.urls import path
 from myapp import views
